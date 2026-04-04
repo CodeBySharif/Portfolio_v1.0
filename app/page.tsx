@@ -30,8 +30,8 @@ export default function Portfolio() {
       {/* Navigation */}
       <nav className="fixed w-full z-50 glass-panel border-b-0 border-white/5 py-4 px-6 md:px-12 flex justify-between items-center">
         <div className="font-bold text-xl tracking-tighter">
-          <span className="text-white">Code By </span>
-          <span className="text-gradient">Sharif</span>
+          <span className="text-white">Portfolio </span>
+          <span className="text-gradient">Code By Sharif.</span>
         </div>
         <div className="hidden md:flex gap-8 text-sm font-medium text-slate-300">
           <a href="#about" className="hover:text-white transition-colors">About</a>
