@@ -85,7 +85,7 @@ export default function Portfolio() {
             </div>
 
             <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
-              {['TypeScript', 'React & Next.js', 'Node.js', 'PostgreSQL', 'Tailwind CSS', 'Docker', 'AWS', 'Python'].map((skill) => (
+              {['C#', 'ASP.NET', '.NET Core MVC', '.NET Core Web API', 'Javascript', 'CSS', 'jQuery', 'Microsoft SQL Server'].map((skill) => (
                 <div key={skill} className="glass-panel p-6 rounded-2xl flex flex-col items-center justify-center gap-4 group">
                   <div className="p-4 rounded-full bg-white/5 group-hover:bg-purple-500/20 transition-colors">
                     {skill.includes('React') ? <Code size={24} className="text-purple-400" /> : <Terminal size={24} className="text-blue-400" />}
@@ -115,25 +115,16 @@ export default function Portfolio() {
             <div className="grid md:grid-cols-2 gap-8">
               {[
                 {
-                  title: 'E-Commerce Platform',
-                  desc: 'A full-stack e-commerce solution with real-time inventory management, Stripe integration, and a modern dashboard.',
-                  tags: ['Next.js', 'Stripe', 'Tailwind', 'Prisma'],
+                  title: 'AH Group Enterprise',
+                  desc: 'A small e-commerce website with a landing page and an admin module to manage sales and products.',
+                  tags: ['Next.js', 'Tailwind CSS', 'TypeScript', 'JavaScript', 'Netlify', 'Google Sheets Integration'],
                 },
                 {
-                  title: 'AI Content Generator',
-                  desc: 'A SaaS application leveraging OpenAI models to help creators generate engaging social media content.',
-                  tags: ['React', 'Node.js', 'OpenAI API', 'MongoDB'],
-                },
-                {
-                  title: 'Financial Dashboard',
-                  desc: 'A beautiful data visualization tool mapping complex financial datasets into readable, interactive charts.',
-                  tags: ['TypeScript', 'D3.js', 'Tailwind'],
-                },
-                {
-                  title: 'Developer CLI',
-                  desc: 'A command line interface tool written in Go to automate standard environment setup routines.',
-                  tags: ['Go', 'CLI', 'Automation'],
+                  title: 'Flight Tracker PWA',
+                  desc: 'A progressive web app that can be installed on any device to track flights using the AviationStack API.',
+                  tags: ['Next.js', 'Tailwind CSS', 'TypeScript', 'JavaScript', 'Vercel'],
                 }
+
               ].map((project, idx) => (
                 <div key={idx} className="glass-panel p-8 rounded-3xl group flex flex-col justify-between">
                   <div>
